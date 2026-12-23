@@ -1,0 +1,6 @@
+.edge-tmp*/
+.det-out*/
+out/
+node_modules/
+*.tar.gz
+.DS_Store

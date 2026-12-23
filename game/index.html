@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suncrest Grand Prix</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="game-shell">
+<canvas id="gl-canvas" width="1280" height="720"></canvas>
+<canvas id="hud-canvas" width="1280" height="720"></canvas>
+<section id="title-overlay" class="overlay-screen">
+<div class="title-card">
+<div class="title-eyebrow">COASTAL &amp; CANYON CHAMPIONSHIP</div>
+<h1 class="title-logo">SUNCREST<span>GRAND PRIX</span></h1>
+<div id="circuit-grid" class="circuit-grid"></div>
+<div class="title-actions">
+<button id="play-btn" class="primary-btn">START RACE</button>
+<button id="mute-btn" class="ghost-btn">SOUND: ON</button>
+</div>
+<div class="controls-strip">
+<span><b>WASD / ARROWS</b> Drive</span>
+<span><b>SPACE / SHIFT</b> Hop &amp; Drift</span>
+<span><b>E / ENTER / CLICK</b> Item</span>
+<span><b>P</b> Pause</span>
+<span><b>R</b> Restart</span>
+</div>
+</div>
+</section>
+<section id="pause-overlay" class="overlay-screen hidden">
+<div class="pause-card">
+<h2>RACE PAUSED</h2>
+<div class="pause-actions">
+<button id="resume-btn" class="primary-btn">RESUME</button>
+<button id="restart-btn" class="ghost-btn">RESTART</button>
+<button id="menu-btn" class="ghost-btn">CIRCUITS</button>
+</div>
+</div>
+</section>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
